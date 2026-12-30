@@ -31,7 +31,7 @@ jobs:
         run: cp app/build/outputs/bundle/release/app-release.aab "Yala Tech.aab"
       - uses: actions/upload-artifact@v4
         with:
-          name: NetsaTech-APK
+          name: YalaTech-APK
           path: app/build/outputs/apk/debug/*.apk
       - uses: actions/upload-artifact@v4
         with:
