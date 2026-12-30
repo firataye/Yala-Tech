@@ -28,12 +28,12 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: gradle assembleDebug bundleRelease
       - name: Rename bundle
-        run: cp app/build/outputs/bundle/release/app-release.aab "Netsa Tech.aab"
+        run: cp app/build/outputs/bundle/release/app-release.aab "Yala Tech.aab"
       - uses: actions/upload-artifact@v4
         with:
           name: NetsaTech-APK
           path: app/build/outputs/apk/debug/*.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: NetsaTech-AAB
-          path: Netsa Tech.aab
+          name: YalaTech-AAB
+          path: Yala Tech.aab
